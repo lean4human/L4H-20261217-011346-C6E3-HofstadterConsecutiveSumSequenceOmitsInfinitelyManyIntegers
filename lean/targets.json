@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011346-C6E3-HofstadterConsecutiveSumSequenceOmitsInfinitelyManyIntegers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "58721d1fb18aefd24fa8669c46f9556dfb89ec41bc22c8b1378f90bef219cb4e",
+      "source": {
+        "revision": "2ac260ff19734e161bb9c67a97c8bb11254b0c0b",
+        "path": "README.md",
+        "sha256": "0f8bfc4b9cd7c979fdd8e15dff124f560927fd3987d2e897130cea9efd8fbc10",
+        "authors": [
+          "Quanyu Tang"
+        ],
+        "locator": "Tang, arXiv:2603.09939v3, Definition 1, Conjecture 3 and the last assertion of Theorem 4. Section 3.3 proves the theorem.",
+        "prior_credit": "OEIS A005243 records the conjecture in its Comments section. Quanyu Tang proves it in Theorem 4. Tang’s acknowledgments and Erdős Problems 423 credit Matthew Bolan with an independent proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "The Hofstadter consecutive-sum sequence omits infinitely many positive integers. In other words, the set $\\{m\\in\\mathbb{Z}_{>0}\\mid \\forall n\\ge 1,\\ a_n\\ne m\\}$ is infinite.",
+          "title": "Infinitely many positive integers omitted by the Hofstadter consecutive-sum sequence",
+          "value": "The statement isolates the qualitative result about which positive integers ever occur in the canonical greedy sequence. It captures the infinitude of omissions established by both proofs."
+        },
+        "zh": {
+          "statement": "霍夫施塔特连续和数列遗漏无穷多个正整数。也就是说，集合 $\\{m\\in\\mathbb{Z}_{>0}\\mid \\forall n\\ge 1,\\ a_n\\ne m\\}$ 是无限集。",
+          "title": "霍夫施塔特连续和数列遗漏无穷多个正整数",
+          "value": "这个命题把标准贪心数列的漏数结论单独表述出来。两份证明都确立了遗漏的正整数有无穷多个。"
+        }
+      }
+    }
+  }
 }
